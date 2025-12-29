@@ -1,0 +1,5 @@
+# requirements.txt
+langchain
+langchain-openai
+python-dotenv
+pytest
